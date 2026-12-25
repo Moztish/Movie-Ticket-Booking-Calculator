@@ -24,3 +24,4 @@ the ability to calculate movie ticket prices at the theater
 ## Установка
 
 1. Склонируйте репозиторий:
+https://github.com/Moztish/Movie-Ticket-Booking-Calculator.git
