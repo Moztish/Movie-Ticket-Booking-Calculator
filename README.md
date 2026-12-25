@@ -6,22 +6,22 @@ Movie Ticket Booking Calculator
 
 the ability to calculate movie ticket prices at the theater
 
-## В данном файле представлены такие оспекты
-Пользователь имеет право на бронирование билета
-Пользователь имеет право на посещение вечерних представлений
-Пользователь не имеет права на скидку для членов клуба
-Скидка:
-Будут начислены дополнительные сборы
-Дополнительные сборы:
-Условия бронирования билета выполнены
-Сервисный сбор:
-Окончательная стоимость билета:
+## This file covers the following aspects:
+The user is eligible to book a ticket
+The user is eligible to attend evening showings
+The user is not eligible for the club member discount
+Discount:
+Additional fees will be charged
+Additional fees:
+Ticket booking conditions are met
+Service fee:
+Final ticket price:
 
-## Технологии
+## Technologies
 
 - Python
 
-## Установка
+## Installation
 
-1. Склонируйте репозиторий:
+1. Clone the repository:
 https://github.com/Moztish/Movie-Ticket-Booking-Calculator.git
